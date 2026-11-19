@@ -8681,6 +8681,27 @@ command to generate the output files.
     <sub-class-of type="application/json"/>
     <glob pattern="*.gltf"/>
   </mime-type>
+  <mime-type type="model/vnd.usda">
+    <comment>Universal Scene Description ASCII document</comment>
+    <sub-class-of type="text/plain"/>
+    <magic>
+      <match type="string" value="#usda 1.0\n" offset="0"/>
+      <match type="string" value="#usda 1.0\r\n" offset="0"/>
+    </magic>
+    <glob pattern="*.usda"/>
+  </mime-type>
+  <mime-type type="model/x-usdc">
+    <comment>Universal Scene Description Crate document</comment>
+    <magic>
+      <match type="string" value="PXR-USDC" offset="0"/>
+    </magic>
+    <glob pattern="*.usdc"/>
+  </mime-type>
+  <mime-type type="model/vnd.usdz+zip">
+    <comment>Universal Scene Description archive</comment>
+    <sub-class-of type="application/zip"/>
+    <glob pattern="*.usdz"/>
+  </mime-type>
   <mime-type type="model/vrml">
     <comment>VRML document</comment>
     <acronym>VRML</acronym>

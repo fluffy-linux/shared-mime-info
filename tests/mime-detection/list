@@ -1370,6 +1370,15 @@ cube.wrl model/vrml
 test.glb model/gltf-binary
 # Copied from https://github.com/KhronosGroup/glTF-Sample-Models/blob/master/2.0/TriangleWithoutIndices/glTF/TriangleWithoutIndices.gltf
 test.gltf model/gltf+json ox
+# OpenUSD (see ../fixture-generation/openusd.md)
+registered-scene.usda model/vnd.usda
+registered-scene.usd model/vnd.usda x
+registered-crate.usdc model/x-usdc
+registered-crate.usd model/x-usdc x
+registered-scene.usdz model/vnd.usdz+zip ox
+registered-not-crate.usd application/octet-stream
+registered-usda-prefix.txt text/plain
+registered-usda-longer-version.txt text/plain
 # Synthetic E57 headers, see ../fixture-generation/e57.md
 e57.e57 model/e57
 e57-no-extension model/e57 x
