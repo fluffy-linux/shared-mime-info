@@ -210,6 +210,20 @@ folder.svg image/svg+xml
 # Copied from https://gitlab.freedesktop.org/xdg/shared-mime-info/issues/116#note_225851
 terminal-app.svg image/svg+xml
 network-symbolic.svg image/svg+xml
+# Synthetic fixtures: see tests/fixture-generation/dxf.md
+dxf-binary-header image/vnd.dxf x
+dxf-ascii-header image/vnd.dxf x
+dxf-entities image/vnd.dxf x
+dxf-commented image/vnd.dxf x
+dxf-multiple-comments image/vnd.dxf x
+dxf-padded-crlf image/vnd.dxf x
+dxf-tables image/vnd.dxf x
+dxf-section-lookalike image/vnd.dxf x
+dxf-header-lookalike text/plain x
+dxf-wrong-code text/plain x
+dxf-swapped text/plain x
+dxf-notes text/plain x
+dxf-bad-sentinel application/octet-stream
 # Zeb model from http://www.geo-metricks.com/geo-shop/shop-htm/free-object-info.htm truncated to 1Ko
 zeb.3ds image/x-3ds x
 # Generated using astcenc-sse2 -cl test.png test.astc 4x4 -thorough

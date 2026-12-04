@@ -7970,8 +7970,13 @@ command to generate the output files.
     <comment>DXF vector image</comment>
     <glob pattern="*.dxf"/>
     <magic>
-      <match type="string" value="\nHEADER\n" offset="0:64"/>
-      <match type="string" value="\x0d\nHEADER\x0d\n" offset="0:64"/>
+      <match type="string" value="AutoCAD Binary DXF\r\n\x1a\0" offset="0"/>
+      <match type="string" value="0\nSECTION\n2\n" offset="0:256"/>
+      <match type="string" value="0\nSECTION\n 2\n" offset="0:256"/>
+      <match type="string" value="0\nSECTION\n  2\n" offset="0:256"/>
+      <match type="string" value="0\r\nSECTION\r\n2\r\n" offset="0:256"/>
+      <match type="string" value="0\r\nSECTION\r\n 2\r\n" offset="0:256"/>
+      <match type="string" value="0\r\nSECTION\r\n  2\r\n" offset="0:256"/>
     </magic>
   </mime-type>
   <mime-type type="image/vnd.ms-modi">

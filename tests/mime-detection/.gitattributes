@@ -1,3 +1,4 @@
 # Preserve the literal CRLF bytes in these detection fixtures.
+dxf-padded-crlf binary
 josm-session-crlf binary
 flutter-metadata-crlf binary
