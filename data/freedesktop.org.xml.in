@@ -6302,6 +6302,47 @@ command to generate the output files.
     </magic>
     <glob pattern="*.sub"/>
   </mime-type>
+  <mime-type type="text/x-flipper-subghz">
+    <comment>Flipper Zero Sub-GHz data</comment>
+    <!-- Preserve the subtitle fallback when there is no recognizable header. -->
+    <glob pattern="*.sub" weight="40"/>
+    <magic>
+      <match type="string" value="Filetype: Flipper SubGhz Key File" offset="0"/>
+      <match type="string" value="Filetype: Flipper SubGhz RAW File" offset="0"/>
+      <match type="string" value="Filetype: Flipper SubGhz Setting File" offset="0"/>
+      <match type="string" value="Filetype: Flipper SubGhz Keystore File" offset="0"/>
+      <!-- Firmware examples start with usage comments before the header. -->
+      <match type="string" value="# " offset="0">
+        <match type="string" value="\nFiletype: Flipper SubGhz Setting File" offset="2:128"/>
+        <match type="string" value="\nFiletype: Flipper SubGhz Keystore File" offset="2:512"/>
+      </match>
+    </magic>
+  </mime-type>
+  <mime-type type="text/x-flipper-infrared">
+    <comment>Flipper Zero infrared signals</comment>
+    <magic>
+      <match type="string" value="Filetype: IR signals file" offset="0"/>
+      <match type="string" value="Filetype: IR library file" offset="0"/>
+    </magic>
+  </mime-type>
+  <mime-type type="text/x-flipper-nfc">
+    <comment>Flipper Zero NFC device data</comment>
+    <magic>
+      <match type="string" value="Filetype: Flipper NFC device" offset="0"/>
+    </magic>
+  </mime-type>
+  <mime-type type="text/x-flipper-rfid">
+    <comment>Flipper Zero LF RFID key</comment>
+    <magic>
+      <match type="string" value="Filetype: Flipper RFID key" offset="0"/>
+    </magic>
+  </mime-type>
+  <mime-type type="text/x-flipper-ibutton">
+    <comment>Flipper Zero iButton key</comment>
+    <magic>
+      <match type="string" value="Filetype: Flipper iButton key" offset="0"/>
+    </magic>
+  </mime-type>
   <mime-type type="text/x-iMelody">
     <comment>iMelody ringtone</comment>
     <magic>
@@ -8573,6 +8614,10 @@ command to generate the output files.
     <expanded-acronym>X BitMap</expanded-acronym>
     <glob pattern="*.xbm"/>
   </mime-type>
+  <mime-type type="image/x-flipper-fxbm">
+    <comment>Flipper Zero bitmap sprite</comment>
+    <glob pattern="*.fxbm"/>
+  </mime-type>
   <mime-type type="image/x-xcf">
     <comment>GIMP image</comment>
     <glob pattern="*.xcf"/>
@@ -9907,6 +9952,7 @@ command to generate the output files.
     </magic>
     <glob pattern="*.py" weight="60"/>
     <glob pattern="*.wsgi" weight="60"/>
+    <glob pattern="application.fam" case-sensitive="true"/>
   </mime-type>
   <mime-type type="text/x-cython">
     <comment>Cython source code</comment>

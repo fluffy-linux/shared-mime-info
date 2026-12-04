@@ -1,0 +1,6 @@
+# Rename this example to keeloq_mfcodes_user to supply additional keys.
+# Each entry describes a manufacturer key, its learning type and a name.
+# This example intentionally contains no keys.
+Filetype: Flipper SubGhz Keystore File
+Version: 0
+Encryption: 0

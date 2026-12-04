@@ -133,6 +133,8 @@ nitf-not-imagery text/plain x
 nsif-1.0.ntf application/vnd.nitf x
 test.webp image/webp
 test.xbm image/x-xbitmap ox
+# Synthetic 8x1 FXBM sprite; see ../fixture-generation/flipper.md for the sprite and CRLF fixtures.
+sprite.fxbm image/x-flipper-fxbm ox
 test.xcf image/x-xcf
 test.gbr image/x-gimp-gbr
 test.gih image/x-gimp-gih ox
@@ -535,6 +537,15 @@ mpsub-long text/plain x
 subtitle.ssa text/x-ssa
 # Copied from http://wiki.videolan.org/SubViewer
 subtitle-subviewer.sub text/x-subviewer x
+# Flipper Sub-GHz headers without captured signals.
+flipper-key.sub text/x-flipper-subghz x
+flipper-raw.sub text/x-flipper-subghz x
+subghz-setting.sub text/x-flipper-subghz x
+# https://github.com/flipperdevices/flipperzero-firmware/blob/dev/applications/main/subghz/resources/subghz/assets/setting_user.example
+setting_user.example text/x-flipper-subghz x
+keeloq_mfcodes_user text/x-flipper-subghz x
+keeloq_mfcodes_user.example text/x-flipper-subghz x
+commented-setting text/plain x
 # Copied from http://www.iandevlin.com/html5test/webvtt/upc-video-subtitles-en.vtt
 upc-video-subtitles-en.vtt text/vtt
 # Lyrics for https://commons.wikimedia.org/wiki/File:Twinkle_Twinkle_Little_Star_-_sung_with_full_lyrics.ogg (CC0)
@@ -843,6 +854,9 @@ test.scss text/x-scss ox
 test.jnlp application/x-java-jnlp-file
 # Python script
 test.py text/x-python
+# Only the actual Flipper manifest basename is Python; other .fam files need not be.
+application.fam text/x-python ox
+plink-samples.fam text/plain x
 test.pyx text/x-cython ox
 # https://gitlab.freedesktop.org/xdg/shared-mime-info/-/issues/127
 test_issue127.py text/x-python ox
@@ -2292,3 +2306,17 @@ fiduswriter-book.fidusbook application/vnd.fiduswriter.book+zip
 fiduswriter-book-legacy.fidusbook application/vnd.fiduswriter.book+zip
 fiduswriter-template.fidustemplate application/vnd.fiduswriter.template+zip
 fiduswriter-template-legacy.fidustemplate application/vnd.fiduswriter.template+zip
+
+# Flipper Zero data headers without captured signals or credentials.
+# https://developer.flipper.net/flipperzero/doxygen/file_formats.html
+flipper-infrared.ir text/x-flipper-infrared x
+flipper-infrared-crlf text/x-flipper-infrared x
+flipper-nfc.nfc text/x-flipper-nfc x
+flipper-rfid.rfid text/x-flipper-rfid x
+flipper-ibutton.ibtn text/x-flipper-ibutton x
+ibutton-comment.ibtn text/x-flipper-ibutton x
+ir-library.ir text/x-flipper-infrared x
+# Unrelated files with the same suffixes.
+llvm-module.ir text/plain x
+emv-resources.nfc text/plain x
+bruce-dump.rfid text/plain x
