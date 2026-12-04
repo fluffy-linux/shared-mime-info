@@ -2215,6 +2215,20 @@ test.chart.puml text/vnd.plantuml
 test.files.puml text/vnd.plantuml
 registered-diagram.mmd application/vnd.mermaid ox
 registered-diagram.mermaid application/vnd.mermaid ox
+# See ../fixture-generation/drawio.md for the compound image suffixes.
+diagram.drawio application/vnd.jgraph.mxfile
+drawio-export application/vnd.jgraph.mxfile x
+drawio-declaration application/vnd.jgraph.mxfile x
+drawio-declaration-crlf application/vnd.jgraph.mxfile x
+drawio-declaration-inline application/vnd.jgraph.mxfile x
+# Don't search past the XML declaration into comments or nested elements.
+drawio-export.xml application/xml
+drawio-comment.xml application/xml
+drawio-lookalike.xml application/xml
+# At byte zero the longer name must not match the mxfile start tag.
+drawio-lookalike text/plain x
+diagram.drawio.svg image/svg+xml
+diagram.drawio.png image/png
 
 # Nix source files
 # https://gitlab.freedesktop.org/xdg/shared-mime-info/-/work_items/268
