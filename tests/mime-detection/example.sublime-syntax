@@ -1,0 +1,8 @@
+%YAML 1.2
+---
+name: Example
+scope: source.example
+contexts:
+  main:
+    - match: '\bhello\b'
+      scope: keyword.other.example

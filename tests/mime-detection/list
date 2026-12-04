@@ -176,6 +176,8 @@ test-really-html-not-perl.html text/html
 test.html text/html
 test.shtml text/x-server-parsed-html
 nomaximize.hta application/hta
+example.sublime-snippet application/xml ox
+example.sublime-snippet text/plain xox
 # Copied from http://cvs.fedoraproject.org/viewvc/comps/comps-f11.xml.in?revision=1.306
 test.xml.in application/xml x
 # Created with Dia 0.97.2
@@ -643,6 +645,19 @@ json_array.json application/json ox
 .flutter-plugins-dependencies application/json ox
 # Copy of json_array.json with comments and trailing commas
 json_array.json5 application/json5 ox
+example.sublime-project application/x-sublime-project ox
+example.sublime-workspace application/x-sublime-workspace ox
+example.sublime-build application/json5 ox
+example.sublime-color-scheme application/json5 ox
+example.sublime-commands application/json5 ox
+example.sublime-completions application/json5 ox
+example.sublime-file-icons application/json5 ox
+example.sublime-keymap application/json5 ox
+example.sublime-macro application/json5 ox
+example.sublime-menu application/json5 ox
+example.sublime-mousemap application/json5 ox
+example.sublime-settings application/json5 ox
+example.sublime-theme application/json5 ox
 # Copied from RFC 7033
 webfinger.jrd application/jrd+json ox
 # Copied from RFC 6902
@@ -706,6 +721,7 @@ html5.css text/css ox
 test.manifest text/cache-manifest
 registered-app.webmanifest application/manifest+json ox
 test.yaml application/yaml
+example.sublime-syntax application/yaml
 .clangd application/yaml ox
 .clang-format application/yaml ox
 _clang-format application/yaml ox
@@ -1023,6 +1039,9 @@ test.wim application/x-ms-wim
 test.zip application/zip
 # Created using WinZip Pro 26
 test.zipx application/zip
+# See ../fixture-generation/sublime.md
+example.sublime-package application/x-sublime-package ox
+example.sublime-package application/zip xox
 # From /usr/lib64/vlc/libcompat.a
 libcompat.a application/x-archive
 libcompat.ar application/x-archive
