@@ -1711,15 +1711,20 @@ test.bsdiff application/x-bsdiff
 test.sqlite3 application/vnd.sqlite3
 # Plain text that starts with the SQLite 3 magic string
 sqlite3-text text/plain x
+# Copy of test.sqlite3 to exercise the shared suffix
+sqlite3-shared.sqlite application/vnd.sqlite3
+sqlite-no-magic.sqlite application/vnd.sqlite3 ox
 # Generated with SQLite, see ../fixture-generation/geopackage.md
 geopackage.gpkg application/geopackage+sqlite3
 geopackage-1.0.gpkg application/geopackage+sqlite3
 geopackage-1.1.gpkg application/geopackage+sqlite3
 geopackage-no-extension application/geopackage+sqlite3 x
+geopackage.sqlite application/geopackage+sqlite3 x
 geopackage-invalid-header application/octet-stream
 # Generated with SQLite, see ../fixture-generation/mbtiles.md
 mbtiles.mbtiles application/x-mbtiles
 mbtiles-no-extension application/x-mbtiles x
+mbtiles.sqlite application/x-mbtiles x
 mbtiles-unmarked.mbtiles application/x-mbtiles ox
 mbtiles-unmarked-no-extension application/vnd.sqlite3 x
 mbtiles-invalid-header application/octet-stream
@@ -1727,6 +1732,8 @@ sqlite-unknown-application-id application/vnd.sqlite3 x
 sqlite-mbtiles-wrong-offset application/vnd.sqlite3 x
 # Generated with sqlite 2.8.17
 test.sqlite2 application/x-sqlite2
+# Copy of test.sqlite2 to exercise the shared suffix
+sqlite2-shared.sqlite application/x-sqlite2 x
 COPYING-encrypted.asc application/pgp-encrypted xoo
 # clear text signatures should not have the same mime type as detached signatures
 COPYING-clearsign.asc application/pgp-signature xxx

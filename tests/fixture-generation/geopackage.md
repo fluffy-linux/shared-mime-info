@@ -17,7 +17,9 @@ for filename, application_id in (
         connection.execute(f"PRAGMA application_id={application_id}")
 ```
 
-`geopackage-no-extension` is a byte-identical copy of `geopackage.gpkg`.
+`geopackage-no-extension` and `geopackage.sqlite` are byte-identical copies of
+`geopackage.gpkg`, testing content detection without a suffix and with the
+shared `.sqlite` suffix.
 `geopackage-invalid-header` is a copy with the first 16 bytes replaced by zeroes.
 The existing `test.sqlite3` fixture checks that ordinary SQLite remains unchanged.
 

@@ -34,6 +34,7 @@ for filename, application_id in (
 
 marked = Path("mbtiles.mbtiles").read_bytes()
 Path("mbtiles-no-extension").write_bytes(marked)
+Path("mbtiles.sqlite").write_bytes(marked)
 Path("mbtiles-unmarked-no-extension").write_bytes(
     Path("mbtiles-unmarked.mbtiles").read_bytes())
 Path("mbtiles-invalid-header").write_bytes(bytes(16) + marked[16:])
@@ -51,9 +52,9 @@ for filename, application_id, user_version in (
         connection.execute(f"PRAGMA user_version={user_version}")
 ```
 
-`application/x-mbtiles` is a proposed unregistered MIME name for this contribution,
-not an IANA-registered type. Both new GIS types inherit from SQLite; generic
-`*.db` and `*.sqlite` patterns are deliberately not assigned to either of them.
+`application/x-mbtiles` is not an IANA-registered type. GeoPackage and MBTiles
+both inherit from SQLite3. Their low-weight `*.sqlite` globs let content
+matching identify marked files, while SQLite3 remains the filename fallback.
 
 References:
 
