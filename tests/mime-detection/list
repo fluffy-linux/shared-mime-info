@@ -1734,6 +1734,16 @@ sqlite-mbtiles-wrong-offset application/vnd.sqlite3 x
 test.sqlite2 application/x-sqlite2
 # Copy of test.sqlite2 to exercise the shared suffix
 sqlite2-shared.sqlite application/x-sqlite2 x
+# Generated with SQLite, see ../fixture-generation/esri-sqlite.md
+esri-spatial-database application/x-esri-spatially-enabled-db x
+esri-spatial-database.sqlite application/x-esri-spatially-enabled-db x
+esri-spatial-database.sqlite3 application/x-esri-spatially-enabled-db x
+esri-spatial-invalid-header application/octet-stream
+esri-spatial-invalid-terminator application/octet-stream
+esri-spatial-wrong-offset application/vnd.sqlite3 x
+esri-spatial-wrong-endian application/vnd.sqlite3 x
+esri-spatial-unknown-id application/vnd.sqlite3 x
+esri-spatial-plain-sqlite application/vnd.sqlite3 x
 COPYING-encrypted.asc application/pgp-encrypted xoo
 # clear text signatures should not have the same mime type as detached signatures
 COPYING-clearsign.asc application/pgp-signature xxx
