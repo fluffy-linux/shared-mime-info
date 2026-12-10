@@ -9303,6 +9303,11 @@ command to generate the output files.
     </magic>
     <glob pattern=".editorconfig"/>
   </mime-type>
+  <mime-type type="text/x-dotenv">
+    <comment>Dotenv environment variables</comment>
+    <glob pattern=".env"/>
+    <glob pattern=".env.*"/>
+  </mime-type>
   <mime-type type="text/x-eiffel">
     <comment>Eiffel source code</comment>
     <magic priority="10">

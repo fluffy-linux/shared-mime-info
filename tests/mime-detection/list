@@ -2197,6 +2197,13 @@ editorconfig0crlf text/x-editorconfig xoo
 editorconfigNlf text/x-editorconfig xoo
 editorconfigNcrlf text/x-editorconfig xoo
 
+# Dotenv file (https://nodejs.org/api/environment_variables.html#env-files)
+.env text/x-dotenv ox
+.env.example text/x-dotenv ox
+.env.production.local text/x-dotenv ox
+# A suffix alone does not identify a dotenv file.
+project.env text/plain x
+
 ## Secure password storage formats (passwords are all "example")
 # pwsafe/"Password Safe" (https://pwsafe.org/)
 # Format: https://github.com/pwsafe/pwsafe/tree/master/docs
