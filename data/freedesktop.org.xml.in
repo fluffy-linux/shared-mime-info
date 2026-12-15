@@ -3588,6 +3588,18 @@ command to generate the output files.
     </magic>
     <root-XML namespaceURI="" localName="mxfile"/>
   </mime-type>
+  <mime-type type="application/vnd.jgraph.mxlibrary">
+    <comment>draw.io shape library</comment>
+    <sub-class-of type="application/xml"/>
+    <magic>
+      <match type="string" value="&lt;mxlibrary&gt;" offset="0"/>
+      <match type="string" value="&lt;mxlibrary " offset="0"/>
+      <match type="string" value="&lt;mxlibrary\t" offset="0"/>
+      <match type="string" value="&lt;mxlibrary\r" offset="0"/>
+      <match type="string" value="&lt;mxlibrary\n" offset="0"/>
+    </magic>
+    <root-XML namespaceURI="" localName="mxlibrary"/>
+  </mime-type>
   <mime-type type="application/x-dvi">
     <comment>TeX DVI document</comment>
     <acronym>DVI</acronym>

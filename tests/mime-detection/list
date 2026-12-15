@@ -2229,6 +2229,12 @@ drawio-lookalike.xml application/xml
 drawio-lookalike text/plain x
 diagram.drawio.svg image/svg+xml
 diagram.drawio.png image/png
+# Hand-written examples: https://www.drawio.com/doc/faq/format-custom-shape-library
+# The generic .xml glob wins by name and file, but not by data.
+drawio-library.xml application/vnd.jgraph.mxlibrary xox
+drawio-library-tags application/vnd.jgraph.mxlibrary x
+drawio-library-lookalike text/plain x
+drawio-library-comment application/xml x
 
 # Nix source files
 # https://gitlab.freedesktop.org/xdg/shared-mime-info/-/work_items/268
