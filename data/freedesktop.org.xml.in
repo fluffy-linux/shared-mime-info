@@ -11106,7 +11106,7 @@ command to generate the output files.
         </match>
       </match>
     </magic>
-    <glob pattern="*.raw"/>
+    <glob pattern="*.raw" weight="40"/>
   </mime-type>
 
   <mime-type type="application/vnd.softpres-ipf-disk-image">
