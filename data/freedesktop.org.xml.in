@@ -11099,9 +11099,9 @@ command to generate the output files.
     <generic-icon name="media-floppy"/>
     <magic>
       <match type="string" value="\x0d\x04" offset="0">
-        <match type="string" value="host_date=" offset="4:128">
-          <match type="string" value="host_time=" offset="4:128">
-            <match type="string" value="name=" offset="4:128"/>
+        <match type="string" value="host_date=" offset="4:256">
+          <match type="string" value="host_time=" offset="4:256">
+            <match type="string" value="name=" offset="4:256"/>
           </match>
         </match>
       </match>
