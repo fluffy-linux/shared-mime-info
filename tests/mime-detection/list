@@ -1372,17 +1372,19 @@ test.glb model/gltf-binary
 test.gltf model/gltf+json ox
 # OpenUSD (see ../fixture-generation/openusd.md)
 registered-scene.usda model/vnd.usda
-registered-scene.usd model/vnd.usda x
-registered-scene-1.1.usd model/vnd.usda x
-registered-scene-1.2.usd model/vnd.usda x
-registered-scene-1.3.usd model/vnd.usda x
+registered-scene.usd model/vnd.usda
+registered-scene-1.1.usd model/vnd.usda
+registered-scene-1.2.usd model/vnd.usda
+registered-scene-1.3.usd model/vnd.usda
+registered-scene-1.4.usd model/vnd.usda
 registered-crate.usdc model/x-usdc
 registered-crate.usd model/x-usdc x
 registered-scene.usdz model/vnd.usdz+zip ox
-registered-not-crate.usd application/octet-stream
+registered-not-crate.bin application/octet-stream
 registered-usda-prefix.txt text/plain
-registered-usda-longer-version.txt text/plain
-registered-usda-1.30.usd text/plain x
+registered-usda-longer-version.txt text/plain ox
+registered-usda-longer-version.txt model/vnd.usda xox
+registered-usda-1.30.usd model/vnd.usda
 # Synthetic E57 headers, see ../fixture-generation/e57.md
 e57.e57 model/e57
 e57-no-extension model/e57 x

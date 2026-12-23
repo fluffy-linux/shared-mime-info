@@ -7,15 +7,13 @@ aligned to 64 bytes. USDZ has no unique ZIP prefix.
 uses the same bytes as `registered-crate.usdc`. The shared `.usd` suffix
 exercises content detection for both representations.
 
-`registered-scene-1.{1,2,3}.usd` are hand-written single-prim scenes. They use
-the headers the [OpenUSD writer] emits when selecting USDA for a new `.usd`
-file and setting `USD_WRITE_NEW_USDA_FILES_AS_VERSION` to 1.1, 1.2, or 1.3;
-the scenes do not need features specific to those versions. ASCII magic
-requires an exact 1.0, 1.1, 1.2, or 1.3 header followed by LF or CRLF. The
-`#usda 1.00` and `#usda 1.30` near misses check that a longer version does not
-match a supported prefix.
+`registered-scene-1.{1,2,3,4}.usd` are hand-written single-prim scenes.
+The [OpenUSD writer] can introduce new minor versions. The `#usda 1.`
+prefix identifies the family without validating the minor version, so
+`#usda 1.00` and `#usda 1.30` match by content too. The `.txt` fixture
+also checks that the filename still selects plain text in combined lookup.
 
-[OpenUSD writer]: https://github.com/PixarAnimationStudios/OpenUSD/blob/ee47c679abde5b467a7b6a41f3b2285564a4222e/pxr/usd/sdf/usdaFileFormat.cpp#L40-L85
+[OpenUSD writer]: https://github.com/PixarAnimationStudios/OpenUSD/blob/dev/pxr/usd/sdf/usdaFileFormat.cpp
 
 The Crate fixtures contain a synthetic bootstrap header, without the table
 of contents or scene data. The negative changes the last identifier byte.
@@ -24,11 +22,21 @@ of contents or scene data. The negative changes the last identifier byte.
 python3 - <<'PY'
 from pathlib import Path
 from struct import pack
+from zipfile import ZipFile, ZipInfo
+
+scene = b'#usda 1.0\n\ndef Xform "Example"\n{\n}\n'
+Path('registered-scene.usda').write_bytes(scene)
+Path('registered-scene.usd').write_bytes(scene)
+entry = ZipInfo('scene.usda', (2020, 1, 1, 0, 0, 0))
+entry.create_system = 3
+entry.extra = pack('<HH20x', 0x1986, 20)
+with ZipFile('registered-scene.usdz', 'w') as archive:
+    archive.writestr(entry, scene)
 
 header = pack('<8s8sQ64x', b'PXR-USDC', bytes((0, 9, 0)), 88)
 Path('registered-crate.usdc').write_bytes(header)
 Path('registered-crate.usd').write_bytes(header)
-Path('registered-not-crate.usd').write_bytes(header[:7] + b'X' + header[8:])
+Path('registered-not-crate.bin').write_bytes(header[:7] + b'X' + header[8:])
 PY
 ```
 

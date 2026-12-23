@@ -1,0 +1,5 @@
+#usda 1.4
+
+def Xform "Scene_4"
+{
+}
