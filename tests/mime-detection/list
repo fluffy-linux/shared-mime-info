@@ -1141,6 +1141,10 @@ mbr-first-sector.mbr application/x-mbr-diskimage x
 mbr-4k-prefix application/x-mbr-diskimage x
 # Disk 1 of the Agony Amiga game truncated to 1Ko
 adf-test.adf application/x-amiga-disk-format
+# Blank formatted disk track, truncated to 128o
+kryoflux-2.20s-floppy-blank10.1-stub.raw application/x-kryoflux-stream x
+# Unused 3.5" floppy image track, truncated to 128o
+kryoflux-3.00s-floppy-track05.0-stub.raw application/x-kryoflux-stream x
 # AppImage
 Leafpad-0.8.17-x86_64.AppImage application/x-iso9660-appimage x
 # AppImage (Type 2)
