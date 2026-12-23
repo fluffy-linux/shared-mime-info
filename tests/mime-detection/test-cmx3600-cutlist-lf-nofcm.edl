@@ -1,0 +1,5 @@
+TITLE: ANOTHER SAMPLE EDIT DECISION LIST
+This too is valid CMX3600. PAL ones did not have FCM statements.
+001  BL  V  C    00:00:00:00 00:00:05:00 00:00:00:00 00:00:05:00
+Unrecognised lines are user notes. User note lines may not be grouped.
+002  AX  B  C    00:00:00:00 00:00:01:00 00:00:05:00 00:00:06:00
