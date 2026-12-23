@@ -1145,6 +1145,8 @@ adf-test.adf application/x-amiga-disk-format
 kryoflux-2.20s-floppy-blank10.1-stub.raw application/x-kryoflux-stream x
 # Unused 3.5" floppy image track, truncated to 128o
 kryoflux-3.00s-floppy-track05.0-stub.raw application/x-kryoflux-stream x
+# Invariant 16o prefix found in all IPF disk image files
+softpres-ipf-floppy-stub.ipf application/vnd.softpres-ipf-disk-image
 # AppImage
 Leafpad-0.8.17-x86_64.AppImage application/x-iso9660-appimage x
 # AppImage (Type 2)
