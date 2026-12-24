@@ -752,6 +752,8 @@ plugins.qmltypes text/x-qml
 text.qmlproject text/x-qml
 # QtiPlot (qti) file
 test.qti application/x-qtiplot
+# Created with `gnuplot -e 'save "empty.gnuplot"'`
+empty.gnuplot application/x-gnuplot
 # Slint file
 app-window.slint text/slint
 # Sass CSS pre-processor file

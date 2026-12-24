@@ -3985,7 +3985,13 @@ command to generate the output files.
   <mime-type type="application/x-gnuplot">
     <comment>Gnuplot document</comment>
     <sub-class-of type="text/plain"/>
+    <sub-class-of type="application/x-executable"/>
     <generic-icon name="x-office-document"/>
+    <magic>
+      <match type="string" value="#!/usr/bin/gnuplot" offset="0"/>
+      <match type="string" value="#!/usr/local/bin/gnuplot" offset="0"/>
+      <match type="string" value="#!/usr/bin/env gnuplot" offset="0"/>
+    </magic>
     <glob pattern="*.gp"/>
     <glob pattern="*.gplt"/>
     <glob pattern="*.gnuplot"/>
