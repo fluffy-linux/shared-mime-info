@@ -781,6 +781,7 @@ command to generate the output files.
     <glob pattern="_clang-format" case-sensitive="true"/>
     <glob pattern=".clang-tidy" case-sensitive="true"/>
     <glob pattern="pubspec.lock" case-sensitive="true"/>
+    <glob pattern="stack.yaml.lock" case-sensitive="true"/>
     <glob pattern="*.sublime-syntax"/>
     <alias type="application/x-yaml"/>
     <alias type="text/yaml"/>

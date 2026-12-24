@@ -742,6 +742,9 @@ _clang-format application/yaml ox
 .clang-tidy application/yaml ox
 # Synthetic Dart pub lockfile
 pubspec.lock application/yaml ox
+# Synthetic Stack lock file (the default project configuration is stack.yaml).
+stack.yaml.lock application/yaml ox
+stack.yaml.lock text/plain xox
 # Synthetic Flutter project metadata (see tests/fixture-generation/flutter-metadata.md)
 .metadata application/yaml x
 flutter-metadata-crlf application/yaml x
