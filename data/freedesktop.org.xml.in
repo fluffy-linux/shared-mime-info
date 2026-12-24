@@ -1026,11 +1026,32 @@ command to generate the output files.
   </mime-type>
   <mime-type type="application/vnd.ms-excel">
     <comment>Excel spreadsheet</comment>
-    <sub-class-of type="application/x-ole-storage"/>
     <generic-icon name="x-office-spreadsheet"/>
     <magic priority="60">
+      <!-- 2.x -->
+      <match type="little16" value="0x0009" offset="0">
+        <match type="little16" value="0x0010" offset="6"/><!-- sheet -->
+        <match type="little16" value="0x0020" offset="6"/><!-- chart -->
+        <match type="little16" value="0x0040" offset="6"/><!-- macro sheet -->
+      </match>
+      <!-- 3.0 -->
+      <match type="little16" value="0x0209" offset="0">
+        <match type="little16" value="0x0010" offset="6"/><!-- sheet -->
+        <match type="little16" value="0x0020" offset="6"/><!-- chart -->
+        <match type="little16" value="0x0040" offset="6"/><!-- macro sheet -->
+        <match type="little16" value="0x0100" offset="6"/><!-- workspace -->
+      </match>
+      <!-- 4.0 -->
+      <match type="little16" value="0x0409" offset="0">
+        <match type="little16" value="0x0010" offset="6"/><!-- sheet -->
+        <match type="little16" value="0x0020" offset="6"/><!-- chart -->
+        <match type="little16" value="0x0040" offset="6"/><!-- macro sheet -->
+        <match type="little16" value="0x0100" offset="6"/><!-- workspace -->
+      </match>
       <match type="string" value="\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" offset="0">
+        <!-- 5.0 through 95 -->
         <match type="string" value="\x10\x08\x02\x00\x00\x00\x00\x00\xc0\x00\x00\x00\x00\x00\x00\x46" offset="592:8192"/>
+        <!-- 97 through 2003 -->
         <match type="string" value="\x20\x08\x02\x00\x00\x00\x00\x00\xc0\x00\x00\x00\x00\x00\x00\x46" offset="592:8192"/>
       </match>
       <match type="string" value="Microsoft Excel 5.0 Worksheet" offset="2080"/>
