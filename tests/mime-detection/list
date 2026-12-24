@@ -2096,6 +2096,11 @@ audio.mca application/octet-stream
 # https://eris.codeberg.page/eer/linkfile.xml
 test.eris application/x-eris-link+cbor
 
+# Darwin program and its universal type
+# The binary source is from JonathanSalwan/binary-samples repo, on Github
+darwin_ls application/x-mach-binary x # MachO-OSX-x64-ls
+darwin_bash application/x-mach-universal-binary x # MachO-OSX-ppc-and-i386-bash
+
 # Linux swap file
 swapfile-test application/x-linux-swap x
 

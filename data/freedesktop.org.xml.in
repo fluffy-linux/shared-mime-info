@@ -3637,6 +3637,31 @@ command to generate the output files.
       <match type="little16" value="0603" offset="0"/>
     </magic>
   </mime-type>
+  <mime-type type="application/x-mach-binary">
+    <comment>Darwin program</comment>
+    <sub-class-of type="application/x-executable"/>
+    <generic-icon name="application-x-executable"/>
+    <magic priority="50">
+      <match type="big32" value="0xfeedface" offset="0"/>
+      <match type="big32" value="0xcefaedfe" offset="0"/>
+      <match type="big32" value="0xfeedfacf" offset="0"/>
+      <match type="big32" value="0xcffaedfe" offset="0"/>
+    </magic>
+    <glob pattern="*.dylib"/>
+  </mime-type>
+  <mime-type type="application/x-mach-universal-binary">
+    <comment>Darwin universal program</comment>
+    <sub-class-of type="application/x-mach-binary"/>
+    <generic-icon name="application-x-executable"/>
+    <!-- This is for distinguishing the magic between a Java class and a Mach-O universal binary -->
+    <magic priority="55"> 
+      <match type="big32" value="0xcafebabf" offset="0"/>
+      <match type="big32" value="0xcafebabe" offset="0">
+        <!-- Universal binaries can have slices; mask 0xffffffe0 allows 0..31 -->
+        <match type="big32" value="0" mask="0xffffffe0" offset="4"/> <!-- Java class files have their major version there, so a mask keeps them apart --> 
+      </match>
+    </magic>
+  </mime-type>
   <mime-type type="application/x-linux-kernel">
     <comment>Linux kernel</comment>
     <sub-class-of type="application/x-executable"/>
