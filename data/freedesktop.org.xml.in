@@ -6334,8 +6334,17 @@ command to generate the output files.
   <mime-type type="text/x-lrc">
     <comment>Song lyrics</comment>
     <magic>
-      <match type="string" value="[00:00.00]" mask="0xff3030ff3030ff3030ff" offset="0:256"/>
-      <match type="string" value="[00:00.000]" mask="0xff3030ff3030ff303030ff" offset="0:256"/>
+      <match type="string" value="[00:00.00]"  mask="0xfff0f0fff8f0fff0f0ff" offset="0:256"/>
+      <match type="string" value="[00:00.000]" mask="0xfff0f0fff8f0fff0f0f0ff" offset="0:256"/>
+      <!-- Mask notes:
+        c & 0xf0 == '0'  if c in "0123456789:;<=>?"
+        c & 0xf8 == '0'  if c in "01234567"
+        This field is [MM:SS.xx] or [MM:SS.xxx] where:
+        MM (minutes) is 00-99 (with mask, approximates two decimal digits)
+        SS (seconds) is 00-59 (with mask, approximates 'under 80 sec')
+        xx is centiseconds (with mask, approximates two decimal digits)
+        xxx is milliseconds (with mask, approximates three decimal digits)
+      -->
       <match type="string" value="[au: instrumental]" offset="0:256"/>
       <match type="string" value="[au:instrumental]" offset="0:256"/>
     </magic>
