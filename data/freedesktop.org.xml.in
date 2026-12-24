@@ -5111,6 +5111,9 @@ command to generate the output files.
     <magic>
       <match type="string" value="Microsoft C/C++ MSF 7.00\r\n\x1aDS" offset="0"/>
       <match type="string" value="Microsoft C/C++ program database 2.00\r\n\x1aJG" offset="0"/>
+      <match type="string" value="BSJB" offset="0">
+        <match type="string" value="PDB v1.0" offset="16"/>
+      </match>
     </magic>
     <glob pattern="*.pdb"/>
   </mime-type>
