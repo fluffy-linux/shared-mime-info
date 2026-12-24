@@ -1615,6 +1615,8 @@ example.inc text/plain x
 babashka-script.bb text/plain x
 blitz-basic.bb text/plain x
 test.cmake text/x-cmake ox
+ExampleConfig.cmake.in text/x-cmake ox
+ExampleConfig.cmake.in text/plain xox
 meson.build text/x-meson ox
 meson_options.txt text/x-meson ox
 meson.options text/x-meson ox

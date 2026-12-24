@@ -1,0 +1,4 @@
+@PACKAGE_INIT@
+
+set(Example_VERSION "@PROJECT_VERSION@")
+include("${CMAKE_CURRENT_LIST_DIR}/ExampleTargets.cmake")
