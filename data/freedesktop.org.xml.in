@@ -2987,13 +2987,15 @@ command to generate the output files.
         <match type="string" value="\040SEGA" offset="256"/>
       </match>
       <!-- 2352-byte sectors -->
-      <match type="string" value="SEGADISCSYSTEM\040\040" offset="16">
-        <match type="string" value="SEGA" offset="272"/>
-        <match type="string" value="\040SEGA" offset="272"/>
-      </match>
-      <match type="string" value="SEGABOOTDISC\040\040\040\040" offset="16">
-        <match type="string" value="SEGA" offset="272"/>
-        <match type="string" value="\040SEGA" offset="272"/>
+      <match type="string" value="\x00\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\x00" offset="0">
+        <match type="string" value="SEGADISCSYSTEM\040\040" offset="16">
+          <match type="string" value="SEGA" offset="272"/>
+          <match type="string" value="\040SEGA" offset="272"/>
+        </match>
+        <match type="string" value="SEGABOOTDISC\040\040\040\040" offset="16">
+          <match type="string" value="SEGA" offset="272"/>
+          <match type="string" value="\040SEGA" offset="272"/>
+        </match>
       </match>
     </magic>
     <glob pattern="*.iso"/>
@@ -3019,7 +3021,9 @@ command to generate the output files.
     <generic-icon name="media-optical"/>
     <magic>
       <match type="string" value="SEGA SEGASATURN" offset="0"/>
-      <match type="string" value="SEGA SEGASATURN" offset="16"/>
+      <match type="string" value="\x00\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\x00" offset="0">
+        <match type="string" value="SEGA SEGASATURN" offset="16"/>
+      </match>
     </magic>
     <glob pattern="*.iso"/>
   </mime-type>
@@ -3027,7 +3031,9 @@ command to generate the output files.
     <comment>Dreamcast disc image</comment>
     <generic-icon name="media-optical"/>
     <magic>
-      <match type="string" value="SEGA SEGAKATANA" offset="16"/>
+      <match type="string" value="\x00\xff\xff\xff\xff\xff\xff\xff\xff\xff\xff\x00" offset="0">
+        <match type="string" value="SEGA SEGAKATANA" offset="16"/>
+      </match>
     </magic>
     <glob pattern="*.iso"/>
   </mime-type>
