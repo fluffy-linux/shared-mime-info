@@ -1206,6 +1206,16 @@ mp4-iso5-header.mp4 video/mp4
 # Disk and CD/DVD images
 iso-file.iso application/vnd.efi.iso oxo
 bug106330.iso application/vnd.efi.iso oxo
+# Created with `mkisofs -o empty.iso /var/empty` and Alcohol 120% version 2.1.1, truncated to the first sector
+alcohol-120-cd.mds application/x-mds
+alcohol-120-cd.mdf application/x-alcohol-120-cd-image
+alcohol-120-dvd.mds application/x-mds
+alcohol-120-dvd.mdf application/x-alcohol-120-cd-image ox
+# Created with `mkisofs -o empty.iso /var/empty` and Daemon Tools Lite 12.6, truncated to the first sector
+daemon-tools-cd.mds application/x-mds
+daemon-tools-cd.mdf application/x-alcohol-120-cd-image ox
+daemon-tools-dvd.mds application/x-mds
+daemon-tools-dvd.mdf application/x-alcohol-120-cd-image ox
 # N+ for PSP truncated to 1Ko
 n-plus.cso application/x-compressed-iso
 # GPT and MBR fixture generation: see ../fixture-generation/raw-disk-images.md
@@ -1345,12 +1355,15 @@ game-boy-color-test.gbc application/x-gameboy-color-rom
 gds-0008.chd application/x-mame-chd
 # Sonic CD truncated to 1Ko
 sega-binfmt-8-segacd.bin application/x-sega-cd-rom x
+sega-binfmt-8-segacd.mdf application/x-sega-cd-rom x
 sega-binfmt-8-segacd.iso application/x-sega-cd-rom x
 # NiGHTS into Dreams truncated to 1Ko
 saturn-test.bin application/x-saturn-rom x
+saturn-test.mdf application/x-saturn-rom x
 saturn-test.iso application/x-saturn-rom x
 # Samba de Amigo track 1 truncated to 1Ko
 dreamcast-us-samba-de-amigo-track-1.bin application/x-dreamcast-rom x
+dreamcast-us-samba-de-amigo-track-1.mdf application/x-dreamcast-rom x
 dreamcast-us-samba-de-amigo-track-1.iso application/x-dreamcast-rom x
 m64p_test_rom.n64 application/x-n64-rom
 m64p_test_rom.v64 application/x-n64-rom
