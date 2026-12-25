@@ -1344,6 +1344,7 @@ game-boy-color-test.gbc application/x-gameboy-color-rom
 # Monkey Ball for Naomi truncated to 1Ko
 gds-0008.chd application/x-mame-chd
 # Sonic CD truncated to 1Ko
+sega-binfmt-8-segacd.bin application/x-sega-cd-rom x
 sega-binfmt-8-segacd.iso application/x-sega-cd-rom x
 # NiGHTS into Dreams truncated to 1Ko
 saturn-test.bin application/x-saturn-rom x
